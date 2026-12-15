@@ -1,5 +1,5 @@
-:HL["/ebook-booknest-preview/_next/static/chunks/16bd7_b6fxxy2.css","style"]
+:HL["/ebook-booknest-preview/_next/static/chunks/0hlew11nedk5c.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"11","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"book","h":96,"c":"$Q2"}]]
-0:{"b":"OgTUcbVDewukzei8g86Oa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"l-GHHuVZXdl5URGkVbpWI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
